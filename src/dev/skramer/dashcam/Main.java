@@ -45,7 +45,6 @@ public final class Main {
         recorder[0] = new Recorder(config, main);
         recorder[0].mirrorFeed = mirror;
         new Guard(config, recorder[0], mirror).start();
-        main.post(new MirrorKey(main, new java.io.File(config.stateDir), mirror));
         if (saveButton != null) saveButton.start();
         Looper.loop();
     }
